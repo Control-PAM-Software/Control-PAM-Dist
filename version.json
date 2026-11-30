@@ -1,8 +1,8 @@
 {
-  "version": "6.0.2",
-  "release_date": "18/11/2026",
-  "url_download": "https://github.com/Control-PAM-Software/Control-PAM-Dist/releases/download/6.0.2/Control_6.0.2.exe",
+  "version": "6.0.3",
+  "release_date": "29/11/2026",
+  "url_download": "https://github.com/Control-PAM-Software/Control-PAM-Dist/releases/download/6.0.3/Control_6.0.3.exe",
   "mandatory": false,
-  "changelog": ["Se agrega configuración AB para definir si se agrupa o no la importación del Excel."],
+  "changelog": ["Se agrega configuración para agrupar los ítems en Anexo y Productos de los Accesorios de AB (única configuración para ambas pestañas)."],
   "checksum": ""
 }
